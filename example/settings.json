@@ -1,0 +1,7 @@
+{
+  "name": "small-program",
+  "files": ["program.js"],
+  "compatibilityDate": "2026-12-08",
+  "answersAt": "/",
+  "watchesInside": true
+}

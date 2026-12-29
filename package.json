@@ -1,0 +1,16 @@
+{
+  "name": "cloudflare-worker-handover",
+  "version": "0.0.0",
+  "description": "Put a program into a new Cloudflare account, let your customer take it over, and see that your own key is dead",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "bin": { "handover": "src/cli.mjs" },
+  "scripts": {
+    "start": "node test/demo.mjs",
+    "test": "node test/try.mjs",
+    "faults": "node test/faults.mjs"
+  },
+  "devDependencies": { "miniflare": "5.20261208.1" }
+}

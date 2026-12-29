@@ -1,0 +1,65 @@
+ok    rule-three: three refusals in a row are a takeover, two are not, and any other answer begins the count again
+ok    rule-new: a key that has never worked may only be too new
+ok    rule-other: 403, 5xx, 429 and silence are no takeover
+ok    rule-end: near the end, and up to half an hour after it, a refusal says nothing
+ok    rule-after: half an hour after the end a key refused three times is enough, but never the time alone
+ok    rule-back: a key that works again was never dead
+ok    rule-no-end: with an end that is no time, nothing is ever called taken
+ok    judge: only refusals with 401, all of them, before the end, prove that the key is dead
+ok    puzzle: Cloudflare’s puzzle is solved right, and one without end is refused
+ok    terms: without accepted terms, or with wrong settings, nothing is asked of Cloudflare
+ok    make: the program is in, it saw its key work, and only the owner can read the file
+ok    new-key: a key that is refused because it is new is tried again
+ok    new-address: a new address that says 403 now and then: the link stays locked until three good answers in a row
+ok    go-on: an upload that Cloudflare refused: the link stays locked, and "go-on" uses the same account
+ok    never-well: a program that never answers well keeps the link locked
+ok    other-link: a link that doesn’t lead to Cloudflare is not kept and not given on
+ok    no-key-inside: without "watchesInside" the program never gets the key
+ok    link: the link comes only when asked for: into a file for its owner, or the browser, never into a log
+ok    link-fails: a browser that doesn’t open doesn’t show the link in its error
+ok    secret-in-error: an error from Cloudflare that repeats the key is cleaned before it is printed
+ok    watch: the takeover is seen, by the maker and by the program, and key and link are gone from the file
+ok    still-works: a key that still works is said so, and nothing is removed
+ok    one-lives: one good answer among refusals means that the key lives
+ok    not-clear: 403, 429, 500, silence and a redirect are never called dead, and nothing is removed
+ok    near-the-end: a key refused at its end proves nothing, and the kit says so
+ok    slow-clock: a computer whose clock is behind doesn’t take the end for a takeover
+ok    after-the-end: after the end every step removes key and link first
+ok    watch-ends: a watch that sees nothing ends with the hour and removes key and link
+ok    closed: a dead key and a program that is gone may be no takeover
+ok    forget: key and link go by hand only with --sure
+ok    few-questions: however many people visit, the program asks Cloudflare once in five seconds
+ok    false-taken: a fault at Cloudflare that answers 401: strangers get nothing from a false "taken", and it is taken back
+ok    owner: after the takeover the settings open for the word that the owner added, and for no other
+ok    shows-nothing: the program never shows key, account or link
+ok    hangs: if Cloudflare doesn’t answer, visitors wait a second at the most, one question is open at a time, and it is given up
+ok    inside-redirect: the program’s question doesn’t follow a redirect, and the key goes nowhere else
+ok    asks-less: once it says "taken" the program asks every half minute, and after the end no more
+ok    old-watch: a watch of an ended handover stops, and doesn’t touch the new one
+ok    forget-wins: "forget" while "make" is at work: key and link don’t come back
+ok    two-makes: several "make" at once make one account
+ok    cut-off: what a killed step left is removed, its lock doesn’t block for ever, and a damaged file shows nothing of itself
+ok    full-disk: with a full disk the verdict is said first, and key and link still go
+ok    slow-step: a step that is only slow keeps its lock, and the others wait
+ok    token-name: the claim token is hidden also if the name of the program is part of it
+ok    page-gone: a page of "open" that is gone the moment a step looks at it stops nothing
+ok    no-lock: without a lock the verdict still comes, and the kit says that key and link are still there
+ok    dead-locks: many steps that find the lock of a dead one never work at the same time
+ok    other-id: an old step doesn’t remove the key of a new handover
+ok    killed-make: a "make" that was killed while it wrote the key: every step removes that piece, and "forget" ends it
+ok    many-links: every file with the link is remembered, also if two are written at once, and never a file of yours
+ok    open-cut: if "open" is stopped, its page goes at once
+ok    cloudflares-clock: the watch ends by Cloudflare’s clock
+ok    plain-words: only secrets are hidden: names in the link are not, and wrong settings show nothing of themselves
+ok    flicker: one failed visit right after the takeover doesn’t spoil the verdict
+ok    link-left: a link that still stands in a file is named at the end
+ok    over-a-minute: the fifteen questions come in five rounds with a pause between
+ok    wrong-clock: with a clock that is far off no account is made
+ok    odd-ends: an end that is over already, or has no time zone, is refused
+ok    odd-address: an address that isn’t one is refused
+ok    own-key: ready only when the key works for the maker and the program has seen it work
+ok    stopped-make: a "make" that was just stopped isn’t run over
+ok    settings: flags go along, and other classes for a program that is in already are refused
+ok    only-cloudflare: the key can’t be sent to another address through the setting for the tests
+
+63 of 63 as expected

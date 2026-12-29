@@ -1,0 +1,29 @@
+
+$ handover make settings.json --terms-accepted
+Solving Cloudflare’s puzzle, some seconds ...
+The program is in. Waiting until it answers well three times in a row ...
+Ready: https://small-program.new-name.workers.dev/
+It has to be taken over before 05:31 UTC. After that the kit can't tell a takeover from the end, and at 05:35 UTC the account ends: Cloudflare deletes what nobody took.
+Next: "handover watch small-program" in one window, and "open" or "link" when your customer is there.
+
+$ handover link small-program --to link.txt
+Written into link.txt. Whoever has this link owns the account. Give it to your customer only, and delete the file
+
+(You give the link to your customer and delete the file.)
+
+$ handover watch small-program
+Watching until 05:35 UTC. If you stop this, run "handover forget small-program --sure" before then, so that key and link don't stay
+
+(Your customer opens the link and takes the account over. Cloudflare’s imitation refuses your key from now on.)
+
+The key was refused. Looking closer ...
+  your key, see the programs: 401, 401, 401, 401, 401
+  your key, see the storage: 401, 401, 401, 401, 401
+  your key, see the addresses: 401, 401, 401, 401, 401
+YOUR KEY IS DEAD, and the program still answers and says "taken": it was taken over.
+https://small-program.new-name.workers.dev/
+Key and link are gone from this computer
+
+What is left in your file: id, ends, address, ready, classes, inside, links, over, at
+What the settings page says to a stranger: This program is yours now. In Cloudflare’s dashboard, open it, then Settings, then Variables and Secrets, and add the secret OWNER_WORD: a long random word.
+
